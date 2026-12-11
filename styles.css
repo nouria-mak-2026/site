@@ -445,6 +445,140 @@ button, input, select { font: inherit; }
 .care-list strong { font-size: 14px; }
 .care-list small { color: #7d9296; margin-top: 2px; }
 
+.conditions {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 56px 64px 64px;
+  background: #fff;
+}
+.conditions-layout {
+  display: grid;
+  grid-template-columns: 43% 57%;
+  min-height: 430px;
+  margin-top: 28px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fbfcfb;
+}
+.condition-video {
+  position: relative;
+  min-height: 430px;
+  overflow: hidden;
+  background: #dceae7;
+}
+.condition-video::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(18,48,68,.78), transparent 58%);
+  pointer-events: none;
+}
+.condition-video img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  transition: opacity .25s, transform .5s;
+}
+.condition-play {
+  width: 68px;
+  height: 68px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  border: 7px solid rgba(255,255,255,.32);
+  border-radius: 50%;
+  color: var(--teal);
+  background: white;
+  background-clip: padding-box;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  box-shadow: 0 12px 30px rgba(18,48,68,.18);
+}
+.condition-play svg { width: 25px; fill: currentColor; }
+.condition-caption {
+  position: absolute;
+  left: 28px;
+  bottom: 24px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+.condition-caption small { font-size: 11px; opacity: .82; }
+.condition-caption strong { margin-top: 3px; font-family: "Manrope", sans-serif; font-size: 22px; }
+.condition-browser { padding: 22px 26px 18px; }
+.condition-tabs {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+  scrollbar-width: thin;
+}
+.condition-tab {
+  flex: 0 0 auto;
+  height: 38px;
+  padding: 0 13px;
+  border: 1px solid #dde7e5;
+  border-radius: 20px;
+  color: #667d84;
+  background: white;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.condition-tab.active { color: white; border-color: var(--teal); background: var(--teal); }
+.condition-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+.condition-item {
+  min-height: 57px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px;
+  border: 1px solid #edf2f1;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: border-color .2s, transform .2s;
+}
+.condition-item:hover { border-color: #acd8d1; transform: translateY(-2px); }
+.condition-item span {
+  width: 31px;
+  height: 31px;
+  flex: 0 0 31px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--teal-dark);
+  background: #edf8f6;
+  font-size: 13px;
+  font-weight: 800;
+}
+.condition-item div { display: flex; flex-direction: column; }
+.condition-item strong { font-size: 12px; }
+.condition-item small { color: #89999d; font-size: 10px; margin-top: 2px; }
+.condition-more {
+  margin-top: 13px;
+  padding: 0;
+  border: 0;
+  color: var(--teal-dark);
+  background: transparent;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.condition-more span { margin-left: 5px; }
+
 .access {
   max-width: 1440px;
   margin: 0 auto;
@@ -559,6 +693,7 @@ button, input, select { font: inherit; }
   .access { padding-left: 32px; padding-right: 32px; }
   .team { padding-left: 32px; padding-right: 32px; }
   .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .conditions { padding-left: 32px; padding-right: 32px; }
   .footer { padding-left: 32px; padding-right: 32px; }
 }
 @media (max-width: 800px) {
@@ -612,6 +747,11 @@ button, input, select { font: inherit; }
   .team-grid { grid-template-columns: 1fr; }
   .doctor-profile { min-height: 190px; }
   .doctor-photo { min-height: 190px; }
+  .conditions { padding: 45px 20px; }
+  .conditions-layout { grid-template-columns: 1fr; }
+  .condition-video { min-height: 300px; }
+  .condition-browser { padding: 18px 16px; }
+  .condition-list { grid-template-columns: 1fr; }
   .footer { min-height: 145px; flex-wrap: wrap; gap: 12px 20px; padding: 25px 20px; }
   .footer p { min-width: 220px; }
 }
