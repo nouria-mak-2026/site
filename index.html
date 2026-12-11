@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MediCare - prenez rendez-vous avec nos médecins spécialistes." />
+    <title>MediCare — Votre santé, notre priorité</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#" aria-label="MediCare accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 30 30"><path d="M12.7 3.2h4.6v9.5h9.5v4.6h-9.5v9.5h-4.6v-9.5H3.2v-4.6h9.5z"/></svg>
+        </span>
+        <span>Medi<span>Care</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="active" href="#accueil">Accueil</a>
+        <a href="#specialites">Spécialités</a>
+        <a href="#apropos">À propos</a>
+        <a href="#equipe">Équipe</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="header-phone" href="tel:+33123456789">
+        <span class="phone-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M21 16.42v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 1.12 3.68 2 2 0 0 1 3.11 1.5h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.8a2 2 0 0 1-.45 2.11L7.07 9.41a16 16 0 0 0 6 6l1.28-1.28a2 2 0 0 1 2.11-.45c.9.33 1.84.56 2.8.69A2 2 0 0 1 21 16.42z"/></svg>
+        </span>
+        <span><small>Urgences &amp; rendez-vous</small><strong>01 23 45 67 89</strong></span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> Votre partenaire santé</div>
+          <h1>Des soins humains,<br />pour une vie <em>meilleure.</em></h1>
+          <p>Une équipe médicale attentive vous accompagne avec expertise et bienveillance, à chaque étape de votre santé.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" type="button" data-open-modal>
+              Prendre rendez-vous
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <a class="button-link" href="#specialites">
+              <span class="play"><svg viewBox="0 0 24 24"><path d="m9 7 8 5-8 5z"/></svg></span>
+              Découvrir nos services
+            </a>
+          </div>
+          <div class="trust-row">
+            <div class="avatars" aria-label="Patients satisfaits">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt="" />
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=80" alt="" />
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt="" />
+            </div>
+            <div><strong>4,9 <span>★★★★★</span></strong><small>plus de 2 000 avis patients</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="shape shape-one"></div>
+          <div class="shape shape-two"></div>
+          <div class="doctor-card">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=90" alt="Médecin souriante" />
+          </div>
+          <div class="float-card appointment-card">
+            <span class="float-icon calendar-icon">
+              <svg viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M3.5 9h17M5.5 5h13a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>
+            </span>
+            <span><small>Prochain rendez-vous</small><strong>Aujourd'hui, 14h30</strong></span>
+          </div>
+          <div class="float-card availability-card">
+            <span class="status-dot"></span>
+            <span><strong>Disponible maintenant</strong><small>Consultation sous 30 min</small></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="specialites">
+        <div class="section-heading">
+          <div>
+            <span class="kicker">Nos spécialités</span>
+            <h2>Des soins adaptés à vos besoins</h2>
+          </div>
+          <a href="#">Voir toutes les spécialités <span>→</span></a>
+        </div>
+        <div class="service-grid">
+          <article class="service-card featured">
+            <div class="service-icon">
+              <svg viewBox="0 0 32 32"><path d="M16 27V16m0 0c-4.8 0-8-3.3-8-8V6h4c4.8 0 8 3.3 8 8v2m-4 0c4.8 0 8-3.3 8-8V6h-4c-4.8 0-8 3.3-8 8v2m0 11c-5 0-9-4-9-9"/><circle cx="16" cy="16" r="3"/></svg>
+            </div>
+            <h3>Médecine générale</h3>
+            <p>Suivi complet, prévention et prise en charge personnalisée.</p>
+            <a href="#" aria-label="En savoir plus sur la médecine générale">→</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 32 32"><path d="M10 4v8c0 3.3 2.7 6 6 6s6-2.7 6-6V4M7 4h6M19 4h6M16 18v5m-5 5c1.2-3 2.9-5 5-5s3.8 2 5 5"/></svg>
+            </div>
+            <h3>Cardiologie</h3>
+            <p>Diagnostic et suivi des maladies cardiovasculaires.</p>
+            <a href="#" aria-label="En savoir plus sur la cardiologie">→</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 32 32"><path d="M16 28c6-4 10-9 10-15A10 10 0 0 0 6 13c0 6 4 11 10 15z"/><path d="M16 21V7m-5 10c3 0 5-2 5-5m5 5c-3 0-5-2-5-5"/></svg>
+            </div>
+            <h3>Pédiatrie</h3>
+            <p>Des soins attentionnés pour accompagner les enfants.</p>
+            <a href="#" aria-label="En savoir plus sur la pédiatrie">→</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 10v12M10 16h12"/><circle cx="16" cy="16" r="4"/></svg>
+            </div>
+            <h3>Dermatologie</h3>
+            <p>Experts de la santé de la peau, des cheveux et des ongles.</p>
+            <a href="#" aria-label="En savoir plus sur la dermatologie">→</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel">
+        <button class="modal-close" type="button" aria-label="Fermer" data-close-modal>×</button>
+        <span class="kicker">Rendez-vous</span>
+        <h2 id="modal-title">Comment pouvons-nous vous aider ?</h2>
+        <form id="appointment-form">
+          <label>Votre nom<input type="text" name="name" placeholder="Nom complet" required /></label>
+          <label>Spécialité
+            <select name="specialty" required>
+              <option value="">Choisir une spécialité</option>
+              <option>Médecine générale</option>
+              <option>Cardiologie</option>
+              <option>Pédiatrie</option>
+              <option>Dermatologie</option>
+            </select>
+          </label>
+          <label>Numéro de téléphone<input type="tel" name="phone" placeholder="06 12 34 56 78" required /></label>
+          <button class="button button-primary" type="submit">Demander un rendez-vous</button>
+        </form>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
