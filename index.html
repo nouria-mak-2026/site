@@ -3,372 +3,156 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="MediCare - prenez rendez-vous avec nos médecins spécialistes." />
-    <title>MediCare — Votre santé, notre priorité</title>
+    <meta name="theme-color" content="#f6f7f5" />
+    <meta name="description" content="LUMIO AI, votre espace intelligent pour discuter, trouver des idées, écrire et résumer." />
+    <title>LUMIO AI — Votre espace intelligent</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <header class="header">
-      <a class="brand" href="#" aria-label="MediCare accueil">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 30 30"><path d="M12.7 3.2h4.6v9.5h9.5v4.6h-9.5v9.5h-4.6v-9.5H3.2v-4.6h9.5z"/></svg>
-        </span>
-        <span>Medi<span>Care</span></span>
-      </a>
-
-      <nav class="nav" aria-label="Navigation principale">
-        <a class="active" href="#accueil">Accueil</a>
-        <a href="#specialites">Spécialités</a>
-        <a href="#pediatrie">Pédiatrie</a>
-        <a href="#maladies">Maladies</a>
-        <a href="#equipe">Équipe</a>
-        <a href="#acces">Nous trouver</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <a class="header-phone" href="tel:+33123456789">
-        <span class="phone-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M21 16.42v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 1.12 3.68 2 2 0 0 1 3.11 1.5h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.8a2 2 0 0 1-.45 2.11L7.07 9.41a16 16 0 0 0 6 6l1.28-1.28a2 2 0 0 1 2.11-.45c.9.33 1.84.56 2.8.69A2 2 0 0 1 21 16.42z"/></svg>
-        </span>
-        <span><small>Urgences &amp; rendez-vous</small><strong>01 23 45 67 89</strong></span>
-      </a>
-      <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </header>
-
-    <main>
-      <section class="hero" id="accueil">
-        <div class="hero-copy">
-          <div class="eyebrow"><span></span> Votre partenaire santé</div>
-          <h1>Des soins humains,<br />pour une vie <em>meilleure.</em></h1>
-          <p>Une équipe médicale attentive vous accompagne avec expertise et bienveillance, à chaque étape de votre santé.</p>
-          <div class="hero-actions">
-            <button class="button button-primary" type="button" data-open-modal>
-              Prendre rendez-vous
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </button>
-            <a class="button-link" href="#specialites">
-              <span class="play"><svg viewBox="0 0 24 24"><path d="m9 7 8 5-8 5z"/></svg></span>
-              Découvrir nos services
-            </a>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#accueil" aria-label="LUMIO AI, accueil" data-view="dashboard">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="brand-word">LUMIO<span>AI</span></span>
+        </a>
+        <div class="workspace-label">ESPACE PERSONNEL</div>
+        <nav class="side-nav" aria-label="Navigation principale">
+          <button class="nav-item active" type="button" data-view="dashboard"><span class="nav-icon">⌂</span>Vue d’ensemble</button>
+          <button class="nav-item" type="button" data-view="chat"><span class="nav-icon">◌</span>Assistant IA<span class="nav-indicator"></span></button>
+          <div class="nav-separator"></div>
+          <p class="nav-caption">VOS OUTILS</p>
+          <button class="nav-item" type="button" data-view="ideas"><span class="nav-icon">✳</span>Générateur d’idées</button>
+          <button class="nav-item" type="button" data-view="writing"><span class="nav-icon">↗</span>Assistant rédaction</button>
+          <button class="nav-item" type="button" data-view="summary"><span class="nav-icon">▤</span>Résumé de texte</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="upgrade-card">
+            <div class="upgrade-spark">✦</div>
+            <p>Les bonnes idées<br /><strong>commencent ici.</strong></p>
+            <span>Un espace, mille possibilités.</span>
+            <div class="upgrade-orb" aria-hidden="true"></div>
           </div>
-          <div class="trust-row">
-            <div class="avatars" aria-label="Patients satisfaits">
-              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt="" />
-              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=80" alt="" />
-              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt="" />
-            </div>
-            <div><strong>4,9 <span>★★★★★</span></strong><small>plus de 2 000 avis patients</small></div>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <div class="shape shape-one"></div>
-          <div class="shape shape-two"></div>
-          <div class="doctor-card">
-            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=90" alt="Médecin souriante" />
-          </div>
-          <div class="float-card appointment-card">
-            <span class="float-icon calendar-icon">
-              <svg viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M3.5 9h17M5.5 5h13a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>
-            </span>
-            <span><small>Prochain rendez-vous</small><strong>Aujourd'hui, 14h30</strong></span>
-          </div>
-          <div class="float-card availability-card">
-            <span class="status-dot"></span>
-            <span><strong>Disponible maintenant</strong><small>Consultation sous 30 min</small></span>
-          </div>
-        </div>
-      </section>
-
-      <section class="services" id="specialites">
-        <div class="section-heading">
-          <div>
-            <span class="kicker">Nos spécialités</span>
-            <h2>Des soins adaptés à vos besoins</h2>
-          </div>
-          <a href="#">Voir toutes les spécialités <span>→</span></a>
-        </div>
-        <div class="service-grid">
-          <article class="service-card featured">
-            <div class="service-icon">
-              <svg viewBox="0 0 32 32"><path d="M16 27V16m0 0c-4.8 0-8-3.3-8-8V6h4c4.8 0 8 3.3 8 8v2m-4 0c4.8 0 8-3.3 8-8V6h-4c-4.8 0-8 3.3-8 8v2m0 11c-5 0-9-4-9-9"/><circle cx="16" cy="16" r="3"/></svg>
-            </div>
-            <h3>Médecine générale</h3>
-            <p>Suivi complet, prévention et prise en charge personnalisée.</p>
-            <a href="#" aria-label="En savoir plus sur la médecine générale">→</a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg viewBox="0 0 32 32"><path d="M10 4v8c0 3.3 2.7 6 6 6s6-2.7 6-6V4M7 4h6M19 4h6M16 18v5m-5 5c1.2-3 2.9-5 5-5s3.8 2 5 5"/></svg>
-            </div>
-            <h3>Cardiologie</h3>
-            <p>Diagnostic et suivi des maladies cardiovasculaires.</p>
-            <a href="#" aria-label="En savoir plus sur la cardiologie">→</a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg viewBox="0 0 32 32"><path d="M16 28c6-4 10-9 10-15A10 10 0 0 0 6 13c0 6 4 11 10 15z"/><path d="M16 21V7m-5 10c3 0 5-2 5-5m5 5c-3 0-5-2-5-5"/></svg>
-            </div>
-            <h3>Pédiatrie</h3>
-            <p>Nourrissons, enfants et adolescents : suivi doux et personnalisé.</p>
-            <a href="#pediatrie" aria-label="Découvrir la pédiatrie">→</a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 10v12M10 16h12"/><circle cx="16" cy="16" r="4"/></svg>
-            </div>
-            <h3>Dermatologie</h3>
-            <p>Experts de la santé de la peau, des cheveux et des ongles.</p>
-            <a href="#" aria-label="En savoir plus sur la dermatologie">→</a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="10"/><path d="M16 6v20M6 16h20"/><circle cx="16" cy="16" r="4"/></svg>
-            </div>
-            <h3>Ophtalmologie</h3>
-            <p>Dépistage, examens de la vue et suivi des troubles oculaires.</p>
-            <a href="#" aria-label="En savoir plus sur l'ophtalmologie">→</a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg viewBox="0 0 32 32"><path d="M8 14c0-5 3-8 8-8s8 3 8 8v4c0 5-3 8-8 8s-8-3-8-8z"/><path d="M11 12h10M12 16v3m8-3v3M13 23c1-2 5-2 6 0"/></svg>
-            </div>
-            <h3>ORL</h3>
-            <p>Prise en charge des oreilles, du nez, de la gorge et des sinus.</p>
-            <a href="#" aria-label="En savoir plus sur l'ORL">→</a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg viewBox="0 0 32 32"><path d="M16 27V14m0 0c-5 0-8-3-8-7V5h4c5 0 8 3 8 7v2m-4 0c5 0 8-3 8-7V5h-4c-5 0-8 3-8 7v2"/></svg>
-            </div>
-            <h3>Gynécologie</h3>
-            <p>Suivi féminin, prévention, grossesse et accompagnement hormonal.</p>
-            <a href="#" aria-label="En savoir plus sur la gynécologie">→</a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg viewBox="0 0 32 32"><path d="M7 26V14l9-7 9 7v12M11 26v-7h10v7M16 7v19"/></svg>
-            </div>
-            <h3>Kinésithérapie</h3>
-            <p>Rééducation après une blessure, une opération ou une douleur.</p>
-            <a href="#" aria-label="En savoir plus sur la kinésithérapie">→</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="pediatrics" id="pediatrie">
-        <div class="pediatrics-image">
-          <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=900&q=85" alt="Bébé accompagné lors d'un suivi médical" />
-          <div class="baby-badge">
-            <strong>0–18 ans</strong>
-            <span>Accueil des bébés et enfants</span>
-          </div>
-        </div>
-        <div class="pediatrics-copy">
-          <span class="kicker">Pédiatrie &amp; nourrissons</span>
-          <h2>Une écoute rassurante dès les premiers jours</h2>
-          <p>Notre équipe accompagne les familles pour prévenir, détecter et prendre soin de la santé de chaque enfant.</p>
-          <div class="care-list">
-            <div><span>✓</span><p><strong>Suivi des bébés</strong><small>Croissance, alimentation, sommeil et vaccins.</small></p></div>
-            <div><span>✓</span><p><strong>Consultations enfants</strong><small>Fièvre, infections, douleurs, développement et vaccination.</small></p></div>
-            <div><span>✓</span><p><strong>Suivi des adolescents</strong><small>Accompagnement physique, scolaire et émotionnel.</small></p></div>
-          </div>
-          <button class="button button-primary" type="button" data-open-modal>
-            Consulter un pédiatre
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          <button class="profile-button" type="button" aria-label="Profil de Camille">
+            <span class="avatar">C</span>
+            <span class="profile-copy"><strong>Camille</strong><small>Espace personnel</small></span>
+            <span class="profile-more">···</span>
           </button>
         </div>
-      </section>
+      </aside>
 
-      <section class="conditions" id="maladies">
-        <div class="section-heading">
-          <div>
-            <span class="kicker">Pathologies prises en charge</span>
-            <h2>Explorez les maladies traitées</h2>
+      <main class="main-content">
+        <header class="topbar">
+          <button class="mobile-menu" type="button" aria-label="Ouvrir la navigation" aria-expanded="false">☰</button>
+          <div class="breadcrumb"><span>Mon espace</span><span class="breadcrumb-slash">/</span><strong id="current-page">Vue d’ensemble</strong></div>
+          <div class="topbar-actions">
+            <span class="status-pill"><i></i> Tout est prêt</span>
+            <button class="top-avatar" type="button" aria-label="Profil">C</button>
           </div>
-        </div>
+        </header>
 
-        <div class="conditions-layout">
-          <div class="condition-video" aria-live="polite">
-            <img id="condition-image" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=85" alt="Consultation médicale" />
-            <button class="condition-play" type="button" id="condition-play" aria-label="Afficher les détails de la pathologie">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7 8 5-8 5z"/></svg>
-            </button>
-            <div class="condition-caption">
-              <small id="condition-count">8 pathologies</small>
-              <strong id="condition-title">Maladies générales</strong>
+        <div class="page-content">
+          <section class="view-panel active" id="view-dashboard" aria-labelledby="welcome-title">
+            <div class="welcome-row">
+              <div>
+                <p class="date-label"><span class="date-sun">✳</span> VOTRE ESPACE DE CRÉATION</p>
+                <h1 id="welcome-title">Bonjour Camille<span class="wave">✦</span></h1>
+                <p class="welcome-subtitle">Une idée en tête ? On peut commencer par là.</p>
+              </div>
+              <div class="today-chip"><span>✦</span> Faites place aux idées neuves</div>
             </div>
-          </div>
 
-          <div class="condition-browser">
-            <div class="condition-tabs" role="tablist" aria-label="Catégories de maladies">
-              <button class="condition-tab active" type="button" role="tab" aria-selected="true" data-condition="general">Générales</button>
-              <button class="condition-tab" type="button" role="tab" aria-selected="false" data-condition="heart">Cœur</button>
-              <button class="condition-tab" type="button" role="tab" aria-selected="false" data-condition="children">Enfants</button>
-              <button class="condition-tab" type="button" role="tab" aria-selected="false" data-condition="skin">Peau</button>
-              <button class="condition-tab" type="button" role="tab" aria-selected="false" data-condition="sensory">Vue &amp; ORL</button>
-              <button class="condition-tab" type="button" role="tab" aria-selected="false" data-condition="women">Femmes</button>
-              <button class="condition-tab" type="button" role="tab" aria-selected="false" data-condition="bones">Corps</button>
+            <div class="hero-card">
+              <div class="hero-copy">
+                <span class="hero-kicker"><span class="hero-kicker-dot"></span> VOTRE ASSISTANT INTELLIGENT</span>
+                <h2>Les idées lumineuses<br />prennent <em>vie ici.</em></h2>
+                <p>Réfléchissez, écrivez, résumez. Un petit coup de pouce suffit parfois à aller plus loin.</p>
+                <button class="hero-cta" type="button" data-view="chat">Discuter avec LUMIO <span>↗</span></button>
+              </div>
+              <div class="hero-art" aria-hidden="true">
+                <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+                <div class="art-star star-one">✦</div><div class="art-star star-two">✧</div>
+                <div class="lumio-orb"><div class="orb-core"></div><div class="orb-shine"></div></div>
+                <div class="art-caption">UNE NOUVELLE PERSPECTIVE</div>
+              </div>
+              <div class="hero-grain" aria-hidden="true"></div>
             </div>
-            <div class="condition-list" id="condition-list"></div>
-            <button class="condition-more" type="button" id="condition-more">Voir toutes les pathologies <span>→</span></button>
-          </div>
-        </div>
-      </section>
 
-      <section class="team" id="equipe">
-        <div class="section-heading">
-          <div>
-            <span class="kicker">Notre équipe</span>
-            <h2>Des médecins à votre écoute</h2>
-          </div>
-          <button class="button button-primary team-button" type="button" data-open-modal>
-            Prendre rendez-vous
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </button>
-        </div>
-        <div class="team-grid">
-          <article class="doctor-profile">
-            <div class="doctor-photo">
-              <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=85" alt="Dr Sophie Martin" />
+            <div class="section-topline">
+              <div><p class="section-eyebrow">À PORTÉE DE MAIN</p><h2>Que souhaitez-vous faire ?</h2></div>
+              <span class="section-note">4 outils pour avancer à votre rythme</span>
             </div>
-            <div class="doctor-info">
-              <span>Pédiatre</span>
-              <h3>Dr Sophie Martin</h3>
-              <p>Nourrissons, enfants et adolescents</p>
-              <button type="button" data-open-modal aria-label="Prendre rendez-vous avec le Dr Sophie Martin">Rendez-vous <b>→</b></button>
+            <div class="tool-grid">
+              <button class="tool-card ideas-card" type="button" data-view="ideas">
+                <span class="tool-icon icon-ideas">✳</span><span class="tool-arrow">↗</span>
+                <span class="tool-title">Trouver des idées</span><span class="tool-description">Débloquez votre créativité et explorez de nouvelles pistes.</span>
+                <span class="tool-link">Lancer le générateur <b>→</b></span>
+              </button>
+              <button class="tool-card writing-card" type="button" data-view="writing">
+                <span class="tool-icon icon-writing">↗</span><span class="tool-arrow">↗</span>
+                <span class="tool-title">Écrire avec fluidité</span><span class="tool-description">Donnez forme à vos pensées, avec le ton qui vous ressemble.</span>
+                <span class="tool-link">Ouvrir l’assistant <b>→</b></span>
+              </button>
+              <button class="tool-card summary-card" type="button" data-view="summary">
+                <span class="tool-icon icon-summary">▤</span><span class="tool-arrow">↗</span>
+                <span class="tool-title">Aller à l’essentiel</span><span class="tool-description">Faites ressortir les points clés de vos longs textes.</span>
+                <span class="tool-link">Résumer un texte <b>→</b></span>
+              </button>
             </div>
-          </article>
-          <article class="doctor-profile">
-            <div class="doctor-photo">
-              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=85" alt="Dr Julien Bernard" />
-            </div>
-            <div class="doctor-info">
-              <span>Cardiologue</span>
-              <h3>Dr Julien Bernard</h3>
-              <p>Prévention et suivi cardiovasculaire</p>
-              <button type="button" data-open-modal aria-label="Prendre rendez-vous avec le Dr Julien Bernard">Rendez-vous <b>→</b></button>
-            </div>
-          </article>
-          <article class="doctor-profile">
-            <div class="doctor-photo">
-              <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=85" alt="Dr Camille Dubois" />
-            </div>
-            <div class="doctor-info">
-              <span>Dermatologue</span>
-              <h3>Dr Camille Dubois</h3>
-              <p>Santé de la peau et dépistage</p>
-              <button type="button" data-open-modal aria-label="Prendre rendez-vous avec le Dr Camille Dubois">Rendez-vous <b>→</b></button>
-            </div>
-          </article>
-          <article class="doctor-profile">
-            <div class="doctor-photo">
-              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=85" alt="Dr Thomas Leroy" />
-            </div>
-            <div class="doctor-info">
-              <span>Médecin généraliste</span>
-              <h3>Dr Thomas Leroy</h3>
-              <p>Suivi général et médecine préventive</p>
-              <button type="button" data-open-modal aria-label="Prendre rendez-vous avec le Dr Thomas Leroy">Rendez-vous <b>→</b></button>
-            </div>
-          </article>
-          <article class="doctor-profile">
-            <div class="doctor-photo">
-              <img src="https://images.unsplash.com/photo-1657553989978-6d5b958e7a5f?auto=format&fit=crop&w=700&q=85" alt="Dr Inès Robert" />
-            </div>
-            <div class="doctor-info">
-              <span>Gynécologue</span>
-              <h3>Dr Inès Robert</h3>
-              <p>Suivi féminin et prévention</p>
-              <button type="button" data-open-modal aria-label="Prendre rendez-vous avec le Dr Inès Robert">Rendez-vous <b>→</b></button>
-            </div>
-          </article>
-          <article class="doctor-profile">
-            <div class="doctor-photo">
-              <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=700&q=85" alt="Dr Nicolas Petit" />
-            </div>
-            <div class="doctor-info">
-              <span>ORL</span>
-              <h3>Dr Nicolas Petit</h3>
-              <p>Oreilles, nez, gorge et audition</p>
-              <button type="button" data-open-modal aria-label="Prendre rendez-vous avec le Dr Nicolas Petit">Rendez-vous <b>→</b></button>
-            </div>
-          </article>
-        </div>
-      </section>
 
-      <section class="access" id="acces">
-        <div class="access-heading">
-          <div>
-            <span class="kicker">Informations pratiques</span>
-            <h2>Nous rendre visite facilement</h2>
-          </div>
-          <a class="access-map" href="https://www.google.com/maps/search/?api=1&query=12+rue+de+la+Sant%C3%A9+75014+Paris" target="_blank" rel="noopener">Voir sur la carte <span>↗</span></a>
-        </div>
-        <div class="access-grid">
-          <article class="access-card">
-            <div class="access-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-12A7 7 0 1 0 5 9c0 5.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            <div class="dashboard-bottom">
+              <div class="quick-chat">
+                <div class="quick-chat-copy"><span class="mini-orb">✦</span><div><strong>Une question vous vient ?</strong><p>LUMIO est là pour y réfléchir avec vous.</p></div></div>
+                <button type="button" class="quick-chat-button" data-view="chat">Écrire un message <span>↗</span></button>
+              </div>
+              <div class="privacy-note"><span class="privacy-icon">◈</span><span><strong>Votre espace, vos idées.</strong><small>Vos échanges restent privés.</small></span></div>
             </div>
-            <div><small>Adresse</small><strong>12 rue de la Santé<br />75014 Paris</strong></div>
-          </article>
-          <article class="access-card">
-            <div class="access-icon">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            </div>
-            <div><small>Horaires d’accueil</small><strong>Lun – Sam : 8h00 – 20h00<br />Dimanche : sur rendez-vous</strong></div>
-          </article>
-          <article class="access-card">
-            <div class="access-icon">
-              <svg viewBox="0 0 24 24"><path d="M21 16.42v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 1.12 3.68 2 2 0 0 1 3.11 1.5h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.8a2 2 0 0 1-.45 2.11L7.07 9.41a16 16 0 0 0 6 6l1.28-1.28a2 2 0 0 1 2.11-.45c.9.33 1.84.56 2.8.69A2 2 0 0 1 21 16.42z"/></svg>
-            </div>
-            <div><small>Téléphone</small><strong><a href="tel:+33123456789">01 23 45 67 89</a></strong></div>
-          </article>
-        </div>
-        <p class="access-note">Accessibilité : cabinet accessible aux personnes à mobilité réduite, métro ligne 6 – Glacière.</p>
-      </section>
-    </main>
+          </section>
 
-    <footer class="footer" id="contact">
-      <a class="brand" href="#accueil" aria-label="MediCare accueil">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 30 30"><path d="M12.7 3.2h4.6v9.5h9.5v4.6h-9.5v9.5h-4.6v-9.5H3.2v-4.6h9.5z"/></svg></span>
-        <span>Medi<span>Care</span></span>
-      </a>
-      <p>Votre santé mérite une attention humaine et des soins accessibles.</p>
-      <a class="footer-phone" href="tel:+33123456789">Téléphoner au cabinet <span>→</span></a>
-    </footer>
+          <section class="view-panel tool-view" id="view-chat" aria-labelledby="chat-title" hidden>
+            <div class="tool-heading"><p class="section-eyebrow">VOTRE PARTENAIRE DE RÉFLEXION</p><h1 id="chat-title">Assistant <em>LUMIO</em></h1><p>Une question, une idée, un projet ? Commençons la conversation.</p></div>
+            <div class="chat-layout">
+              <div class="chat-window">
+                <div class="chat-window-header"><div class="assistant-identity"><span class="assistant-avatar">✦</span><span><strong>LUMIO</strong><small><i></i> Prêt à vous aider</small></span></div><span class="chat-encryption">◈ Échanges privés</span></div>
+                <div class="chat-messages" id="chat-messages" aria-live="polite">
+                  <div class="message assistant-message"><span class="message-avatar">✦</span><div class="message-bubble"><p>Bonjour Camille ! Je suis là pour vous aider à réfléchir, clarifier une idée ou trouver votre prochaine piste. Par quoi souhaitez-vous commencer ?</p><time>À l’instant</time></div></div>
+                </div>
+                <form class="chat-composer" id="chat-form"><label class="sr-only" for="chat-input">Votre message à LUMIO</label><textarea id="chat-input" rows="1" placeholder="Écrivez votre message…" required></textarea><button type="submit" aria-label="Envoyer le message">↑</button><span class="composer-hint">Entrée pour envoyer · Maj + Entrée pour une nouvelle ligne</span></form>
+              </div>
+              <aside class="chat-aside"><div class="aside-card"><p class="section-eyebrow">POUR DÉMARRER</p><h3>Parlons de…</h3><button class="prompt-chip" type="button">Aide-moi à organiser ma semaine <span>↗</span></button><button class="prompt-chip" type="button">Comment trouver l’inspiration ? <span>↗</span></button><button class="prompt-chip" type="button">Explique-moi un sujet simplement <span>↗</span></button></div><p class="demo-note">LUMIO propose ici des réponses de démonstration. Connectez un service IA pour activer des conversations génératives.</p></aside>
+            </div>
+          </section>
 
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-      <div class="modal-backdrop" data-close-modal></div>
-      <div class="modal-panel">
-        <button class="modal-close" type="button" aria-label="Fermer" data-close-modal>×</button>
-        <span class="kicker">Rendez-vous</span>
-        <h2 id="modal-title">Comment pouvons-nous vous aider ?</h2>
-        <form id="appointment-form">
-          <label>Votre nom<input type="text" name="name" placeholder="Nom complet" required /></label>
-          <label>Spécialité
-            <select name="specialty" required>
-              <option value="">Choisir une spécialité</option>
-              <option>Médecine générale</option>
-              <option>Cardiologie</option>
-              <option>Pédiatrie — nourrisson ou enfant</option>
-              <option>Dermatologie</option>
-              <option>Ophtalmologie</option>
-              <option>ORL</option>
-              <option>Gynécologie</option>
-              <option>Kinésithérapie</option>
-            </select>
-          </label>
-          <label>Numéro de téléphone<input type="tel" name="phone" placeholder="06 12 34 56 78" required /></label>
-          <button class="button button-primary" type="submit">Demander un rendez-vous</button>
-        </form>
-      </div>
+          <section class="view-panel tool-view" id="view-ideas" aria-labelledby="ideas-title" hidden>
+            <div class="tool-heading"><p class="section-eyebrow">OUVREZ LE CHAMP DES POSSIBLES</p><h1 id="ideas-title">Générateur <em>d’idées</em></h1><p>Partez d’un sujet et laissez votre imagination prendre de l’avance.</p></div>
+            <div class="generator-layout">
+              <form class="form-card" id="ideas-form"><label for="ideas-topic">Sur quel sujet souhaitez-vous des idées ?</label><textarea id="ideas-topic" rows="3" placeholder="Ex. Une campagne de lancement pour une marque de café…" required></textarea><div class="form-row"><label for="ideas-style">Explorer plutôt…</label><select id="ideas-style"><option value="variées">Des pistes variées</option><option value="créatives">Des idées créatives</option><option value="pratiques">Des idées pratiques</option><option value="audacieuses">Des idées audacieuses</option></select></div><button class="submit-button" type="submit">Générer des idées <span>✳</span></button><p class="form-footnote">Quelques idées pour nourrir votre réflexion.</p></form>
+              <div class="result-card" id="ideas-result" aria-live="polite"><div class="result-empty"><span class="empty-art">✳</span><strong>Votre prochaine idée<br />est juste au coin.</strong><p>Décrivez votre sujet pour obtenir une première série de pistes.</p></div></div>
+            </div>
+          </section>
+
+          <section class="view-panel tool-view" id="view-writing" aria-labelledby="writing-title" hidden>
+            <div class="tool-heading"><p class="section-eyebrow">LES MOTS JUSTES, À VOTRE FAÇON</p><h1 id="writing-title">Assistant <em>rédaction</em></h1><p>Transformez une intention en texte clair, naturel et prêt à retravailler.</p></div>
+            <div class="generator-layout">
+              <form class="form-card" id="writing-form"><label for="writing-topic">Que souhaitez-vous rédiger ?</label><textarea id="writing-topic" rows="4" placeholder="Ex. Un message pour annoncer le lancement de notre nouveau projet…" required></textarea><div class="form-row"><label for="writing-format">Format</label><select id="writing-format"><option value="message">Message</option><option value="publication">Publication pour les réseaux</option><option value="email">E-mail</option><option value="introduction">Introduction</option></select></div><div class="form-row"><label for="writing-tone">Ton souhaité</label><select id="writing-tone"><option value="naturel">Naturel et chaleureux</option><option value="professionnel">Professionnel</option><option value="convivial">Convivial</option><option value="inspirant">Inspirant</option></select></div><button class="submit-button" type="submit">Préparer un brouillon <span>↗</span></button><p class="form-footnote">Un point de départ à personnaliser selon votre voix.</p></form>
+              <div class="result-card" id="writing-result" aria-live="polite"><div class="result-empty"><span class="empty-art writing-empty">↗</span><strong>Une page blanche<br />qui ne le restera pas.</strong><p>Indiquez votre intention et choisissez le ton qui vous correspond.</p></div></div>
+            </div>
+          </section>
+
+          <section class="view-panel tool-view" id="view-summary" aria-labelledby="summary-title" hidden>
+            <div class="tool-heading"><p class="section-eyebrow">FAITES DE LA PLACE À L’ESSENTIEL</p><h1 id="summary-title">Résumé de <em>texte</em></h1><p>Collez un texte pour en extraire rapidement les idées principales.</p></div>
+            <div class="summary-layout">
+              <form class="form-card summary-form" id="summary-form"><label for="summary-input">Votre texte</label><textarea id="summary-input" rows="12" placeholder="Collez ou saisissez le texte que vous souhaitez résumer…" required></textarea><div class="text-meta"><span id="character-count">0 caractère</span><span>Votre texte reste dans cette page</span></div><button class="submit-button" type="submit">Résumer le texte <span>✦</span></button><p class="form-footnote">Pour un aperçu rapide, pas pour remplacer une lecture attentive.</p></form>
+              <div class="result-card summary-result" id="summary-result" aria-live="polite"><div class="result-empty"><span class="empty-art summary-empty">▤</span><strong>Le plus important,<br />en un coup d’œil.</strong><p>Votre résumé apparaîtra ici, accompagné des points à retenir.</p></div></div>
+            </div>
+          </section>
+          <footer class="page-footer"><span>© 2026 LUMIO AI · Prototype local, sans service IA connecté</span><span>Conçu pour éclairer vos idées <b>✦</b></span></footer>
+        </div>
+      </main>
     </div>
-    <script src="script.js"></script>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </body>
 </html>
