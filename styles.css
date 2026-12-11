@@ -339,6 +339,126 @@ button, input, select { font: inherit; }
 }
 .featured > a { color: white; background: rgba(255,255,255,.16); }
 
+.pediatrics {
+  max-width: 1312px;
+  margin: 20px auto 64px;
+  display: grid;
+  grid-template-columns: 48% 52%;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #f1f8f6;
+}
+.pediatrics-image {
+  height: 430px;
+  position: relative;
+  overflow: hidden;
+}
+.pediatrics-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+.baby-badge {
+  position: absolute;
+  left: 24px;
+  bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  padding: 14px 18px;
+  border-radius: 9px;
+  background: white;
+  box-shadow: 0 12px 30px rgba(35,78,68,.15);
+}
+.baby-badge strong { color: var(--teal-dark); font-size: 17px; }
+.baby-badge span { color: #7e9296; font-size: 12px; margin-top: 2px; }
+.pediatrics-copy { padding: 42px 54px; }
+.pediatrics-copy h2 {
+  max-width: 520px;
+  margin: 9px 0 12px;
+  font-family: "Manrope", sans-serif;
+  font-size: 36px;
+  line-height: 1.14;
+  letter-spacing: -1.5px;
+}
+.pediatrics-copy > p { max-width: 520px; color: var(--muted); line-height: 1.65; }
+.care-list { display: grid; gap: 10px; margin: 19px 0 24px; }
+.care-list > div { display: flex; align-items: flex-start; gap: 10px; }
+.care-list > div > span {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: var(--teal);
+  font-size: 12px;
+}
+.care-list p { display: flex; flex-direction: column; margin: 0; }
+.care-list strong { font-size: 14px; }
+.care-list small { color: #7d9296; margin-top: 2px; }
+
+.access {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 56px 64px 44px;
+  background: #fbfcfb;
+}
+.access-heading { display: flex; align-items: end; justify-content: space-between; }
+.access-heading h2 {
+  margin: 8px 0 0;
+  font-family: "Manrope", sans-serif;
+  font-size: 32px;
+  letter-spacing: -1.2px;
+}
+.access-map { color: var(--teal-dark); font-size: 14px; font-weight: 700; }
+.access-map span { margin-left: 7px; }
+.access-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 1fr;
+  gap: 16px;
+  margin-top: 26px;
+}
+.access-card {
+  min-height: 105px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+}
+.access-icon {
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--teal);
+  background: #edf8f6;
+}
+.access-icon svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.access-card div:last-child { display: flex; flex-direction: column; }
+.access-card small { color: #8a9a9e; font-size: 11px; margin-bottom: 5px; }
+.access-card strong { font-size: 13px; line-height: 1.55; }
+.access-note { margin: 16px 0 0; color: #7b9195; font-size: 12px; }
+
+.footer {
+  min-height: 112px;
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 24px 64px;
+  color: white;
+  background: var(--ink);
+}
+.footer .brand-mark { background: var(--teal); }
+.footer .brand { font-size: 21px; }
+.footer p { flex: 1; color: #c0cdd1; font-size: 13px; }
+.footer-phone { font-size: 13px; font-weight: 700; }
+.footer-phone span { margin-left: 8px; color: #67c8bb; }
+
 .modal[hidden] { display: none; }
 .modal { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; }
 .modal-backdrop { position: absolute; inset: 0; background: rgba(14,43,53,.48); backdrop-filter: blur(5px); }
@@ -384,6 +504,10 @@ button, input, select { font: inherit; }
   .hero h1 { font-size: 54px; }
   .doctor-card { width: 420px; right: -20px; }
   .services { padding-left: 32px; padding-right: 32px; }
+  .pediatrics { margin-left: 32px; margin-right: 32px; }
+  .pediatrics-copy { padding: 36px 38px; }
+  .access { padding-left: 32px; padding-right: 32px; }
+  .footer { padding-left: 32px; padding-right: 32px; }
 }
 @media (max-width: 800px) {
   .header { height: 76px; padding: 0 20px; }
@@ -421,6 +545,17 @@ button, input, select { font: inherit; }
   .section-heading > a { display: none; }
   .section-heading h2 { font-size: 27px; }
   .service-grid { grid-template-columns: repeat(2, 1fr); }
+  .pediatrics { grid-template-columns: 1fr; margin: 10px 20px 45px; }
+  .pediatrics-image { height: 350px; }
+  .pediatrics-copy { padding: 34px 26px; }
+  .pediatrics-copy h2 { font-size: 30px; }
+  .access { padding: 45px 20px 35px; }
+  .access-grid { grid-template-columns: 1fr; }
+  .access-heading { align-items: flex-start; }
+  .access-heading h2 { font-size: 27px; }
+  .access-map { display: none; }
+  .footer { min-height: 145px; flex-wrap: wrap; gap: 12px 20px; padding: 25px 20px; }
+  .footer p { min-width: 220px; }
 }
 @media (max-width: 500px) {
   .brand { font-size: 21px; }
